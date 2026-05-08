@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30-Day English Mastery | ৩০ দিনে সম্পূর্ণ ইংরেজি শিখুন</title>
+    <meta name="description" content="Learn complete English in 30 days - from basic reading to professional English. Everything explained in Bangla.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <div class="splash-icon">📚</div>
+            <h1 class="splash-title">English Mastery</h1>
+            <p class="splash-subtitle">৩০ দিনে সম্পূর্ণ ইংরেজি — বাংলায় শিখুন</p>
+            <p class="splash-tagline">Basic থেকে Professional — A to Z</p>
+            <div class="splash-loader">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div id="app" class="app hidden">
+        <!-- Sidebar -->
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">📚</span>
+                    <span class="logo-text">EnglishMaster</span>
+                </div>
+                <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle sidebar">☰</button>
+            </div>
+
+            <div class="progress-overview">
+                <div class="progress-circle-container">
+                    <svg class="progress-circle" viewBox="0 0 100 100">
+                        <circle class="progress-bg" cx="50" cy="50" r="45"></circle>
+                        <circle id="progress-ring" class="progress-fill" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <span id="progress-percent" class="progress-text">0%</span>
+                </div>
+                <div class="progress-info">
+                    <span class="progress-label">সম্পন্ন হয়েছে</span>
+                    <span id="progress-days" class="progress-days">0/30 দিন</span>
+                </div>
+            </div>
+
+            <div class="nav-sections">
+                <div class="nav-section">
+                    <h3 class="nav-section-title">🔤 Phase 1: Phonics (Day 1-5)</h3>
+                    <ul class="nav-list" id="nav-phase-1"></ul>
+                </div>
+                <div class="nav-section">
+                    <h3 class="nav-section-title">🧩 Phase 2: Words (Day 6-10)</h3>
+                    <ul class="nav-list" id="nav-phase-2"></ul>
+                </div>
+                <div class="nav-section">
+                    <h3 class="nav-section-title">📐 Phase 3: Grammar (Day 11-16)</h3>
+                    <ul class="nav-list" id="nav-phase-3"></ul>
+                </div>
+                <div class="nav-section">
+                    <h3 class="nav-section-title">✏️ Phase 4: Sentences (Day 17-21)</h3>
+                    <ul class="nav-list" id="nav-phase-4"></ul>
+                </div>
+                <div class="nav-section">
+                    <h3 class="nav-section-title">📖 Phase 5: Translation (Day 22-26)</h3>
+                    <ul class="nav-list" id="nav-phase-5"></ul>
+                </div>
+                <div class="nav-section">
+                    <h3 class="nav-section-title">🎯 Phase 6: Professional (Day 27-30)</h3>
+                    <ul class="nav-list" id="nav-phase-6"></ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main id="main-content" class="main-content">
+            <!-- Top Bar -->
+            <header class="top-bar">
+                <button id="menu-btn" class="menu-btn" aria-label="Open menu">☰</button>
+                <div class="top-bar-info">
+                    <span id="current-day-label" class="current-day-label">Day 1</span>
+                    <span id="current-phase-label" class="current-phase-label">Phase 1: Phonics</span>
+                </div>
+                <div class="top-bar-actions">
+                    <button id="audio-toggle" class="icon-btn" title="শব্দ শুনুন" aria-label="Toggle audio">🔊</button>
+                    <button id="theme-toggle" class="icon-btn" title="থিম পরিবর্তন" aria-label="Toggle theme">🌙</button>
+                </div>
+            </header>
+
+            <!-- Dashboard View -->
+            <section id="dashboard-view" class="view active-view">
+                <div class="dashboard-hero">
+                    <div class="hero-content">
+                        <h1 class="hero-title">স্বাগতম! 🎉</h1>
+                        <h2 class="hero-subtitle">৩০ দিনে সম্পূর্ণ ইংরেজি শিখুন</h2>
+                        <p class="hero-desc">একদম ABC থেকে শুরু করে Professional English পর্যন্ত — সম্পূর্ণ বাংলায় ব্যাখ্যা। প্রতিদিন ৫০টি নতুন শব্দ, Grammar, Sentence Making, Translation সব শিখবেন।</p>
+                        <button id="start-learning-btn" class="btn-primary btn-lg">
+                            <span>শুরু করুন →</span>
+                        </button>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="floating-letters">
+                            <span class="float-letter" style="--delay:0s;--x:20%;--y:10%">A</span>
+                            <span class="float-letter" style="--delay:0.5s;--x:70%;--y:20%">B</span>
+                            <span class="float-letter" style="--delay:1s;--x:40%;--y:60%">C</span>
+                            <span class="float-letter" style="--delay:1.5s;--x:80%;--y:70%">R</span>
+                            <span class="float-letter" style="--delay:2s;--x:10%;--y:80%">E</span>
+                            <span class="float-letter" style="--delay:2.5s;--x:60%;--y:40%">D</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">📅</div>
+                        <div class="stat-value" id="stat-day">Day 1</div>
+                        <div class="stat-label">আজকের দিন</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📝</div>
+                        <div class="stat-value" id="stat-words">0</div>
+                        <div class="stat-label">শব্দ শেখা হয়েছে</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-value" id="stat-score">0</div>
+                        <div class="stat-label">মোট স্কোর</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🔥</div>
+                        <div class="stat-value" id="stat-streak">0</div>
+                        <div class="stat-label">Streak দিন</div>
+                    </div>
+                </div>
+
+                <div class="roadmap-section">
+                    <h2 class="section-title">📍 আপনার ৩০ দিনের রোডম্যাপ</h2>
+                    <div class="roadmap">
+                        <div class="roadmap-phase"><div class="phase-marker phase-1">1</div><div class="phase-info"><h3>Phase 1: Phonics & Sounds</h3><p>Day 1-5 | বর্ণমালা ও উচ্চারণ</p><p class="phase-detail">A-Z এর সঠিক উচ্চারণ, Vowel, Blend, Digraph (ch=চ, sh=শ, th=থ) শিখবেন।</p></div></div>
+                        <div class="roadmap-connector"></div>
+                        <div class="roadmap-phase"><div class="phase-marker phase-2">2</div><div class="phase-info"><h3>Phase 2: Word Building</h3><p>Day 6-10 | শব্দ তৈরি ও Vocabulary</p><p class="phase-detail">প্রতিদিন ৫০টি শব্দ, Prefix, Suffix, Silent Letters শিখবেন।</p></div></div>
+                        <div class="roadmap-connector"></div>
+                        <div class="roadmap-phase"><div class="phase-marker phase-3">3</div><div class="phase-info"><h3>Phase 3: Grammar Foundation</h3><p>Day 11-16 | ব্যাকরণের ভিত্তি</p><p class="phase-detail">Noun, Verb, Tense, Article, Preposition — সব বাংলায় শিখবেন।</p></div></div>
+                        <div class="roadmap-connector"></div>
+                        <div class="roadmap-phase"><div class="phase-marker phase-4">4</div><div class="phase-info"><h3>Phase 4: Sentence Building</h3><p>Day 17-21 | বাক্য তৈরি করা</p><p class="phase-detail">Question, Negative, Complex Sentence, Active-Passive শিখবেন।</p></div></div>
+                        <div class="roadmap-connector"></div>
+                        <div class="roadmap-phase"><div class="phase-marker phase-5">5</div><div class="phase-info"><h3>Phase 5: Translation & Reading</h3><p>Day 22-26 | অনুবাদ ও পড়া</p><p class="phase-detail">বাংলা থেকে ইংরেজি, ইংরেজি থেকে বাংলা অনুবাদ ও Paragraph পড়া শিখবেন।</p></div></div>
+                        <div class="roadmap-connector"></div>
+                        <div class="roadmap-phase"><div class="phase-marker phase-6">6</div><div class="phase-info"><h3>Phase 6: Professional English</h3><p>Day 27-30 | পেশাদার ইংরেজি</p><p class="phase-detail">Speaking, Conversation, Job Interview, Formal English শিখবেন।</p></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lesson View -->
+            <section id="lesson-view" class="view">
+                <div class="lesson-container">
+                    <div class="lesson-header">
+                        <div class="lesson-badge" id="lesson-badge">Day 1</div>
+                        <h1 id="lesson-title" class="lesson-title"></h1>
+                        <p id="lesson-subtitle" class="lesson-subtitle"></p>
+                    </div>
+
+                    <!-- Lesson Tabs -->
+                    <div class="lesson-tabs" id="lesson-tabs">
+                        <button class="tab-btn active" data-tab="lesson">📖 পাঠ</button>
+                        <button class="tab-btn" data-tab="vocabulary">📝 শব্দভাণ্ডার</button>
+                        <button class="tab-btn" data-tab="grammar">📐 ব্যাকরণ ও বাক্য</button>
+                        <button class="tab-btn" data-tab="translation">🔄 অনুবাদ</button>
+                        <button class="tab-btn" data-tab="quiz">🧪 কুইজ</button>
+                    </div>
+
+                    <!-- Tab: Lesson -->
+                    <div class="tab-content active" id="tab-lesson">
+                        <div id="bangla-explanation" class="bangla-box">
+                            <div class="bangla-box-header">
+                                <span class="bangla-icon">🇧🇩</span>
+                                <h3>বাংলায় ব্যাখ্যা</h3>
+                            </div>
+                            <div id="bangla-text" class="bangla-text"></div>
+                        </div>
+                        <div id="lesson-content" class="lesson-content"></div>
+                    </div>
+
+                    <!-- Tab: Vocabulary -->
+                    <div class="tab-content" id="tab-vocabulary">
+                        <div class="vocab-header">
+                            <h2 class="section-title">📝 আজকের ৫০টি শব্দ</h2>
+                            <div class="vocab-search">
+                                <input type="text" id="vocab-search-input" placeholder="শব্দ খুঁজুন..." class="search-input">
+                            </div>
+                        </div>
+                        <div id="vocab-grid" class="vocab-grid"></div>
+                    </div>
+
+                    <!-- Tab: Grammar & Sentences -->
+                    <div class="tab-content" id="tab-grammar">
+                        <div id="grammar-content" class="grammar-content"></div>
+                        <div id="sentences-content" class="sentences-content"></div>
+                    </div>
+
+                    <!-- Tab: Translation -->
+                    <div class="tab-content" id="tab-translation">
+                        <div id="translation-content" class="translation-content"></div>
+                    </div>
+
+                    <!-- Tab: Quiz -->
+                    <div class="tab-content" id="tab-quiz">
+                        <h2 class="quiz-title">🧪 আজকের পরীক্ষা</h2>
+                        <div id="quiz-content" class="quiz-content"></div>
+                        <div id="quiz-result" class="quiz-result hidden"></div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="lesson-nav">
+                        <button id="prev-lesson" class="btn-secondary" disabled>← আগের পাঠ</button>
+                        <button id="complete-lesson" class="btn-success">✅ পাঠ সম্পন্ন করুন</button>
+                        <button id="next-lesson" class="btn-primary">পরের পাঠ →</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="lessons-data.js"></script>
+    <script src="lessons-data-2.js"></script>
+    <script src="vocab-data-1.js"></script>
+    <script src="vocab-data-2.js"></script>
+    <script src="vocab-data-3.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
